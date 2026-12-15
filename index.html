@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Дарья Дружинина — обучение nail-мастеров и маникюр в Ташкенте</title>
-<meta name="description" content="Авторский курс Full Set Master с нуля, повышение квалификации и маникюр в Ташкенте. Бесплатный пробный урок. Есть рассрочка.">
+<meta name="description" content="Авторский курс Full Set Master с нуля, повышение квалификации и маникюр в Ташкенте. Бесплатный пробный урок. Скидка 20% на все курсы до 31 декабря.">
 <meta property="og:title" content="Дарья Дружинина — Nail Education">
 <meta property="og:description" content="Курс Full Set Master с нуля, повышение квалификации, маникюр и наращивание. Бесплатный пробный урок.">
 <meta property="og:type" content="website">
@@ -135,7 +135,12 @@ h3{font-size:26px}
 .stat b{display:block;font-family:var(--serif);font-weight:500;font-size:42px;line-height:1;background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 .stat span{display:block;margin-top:8px;font-size:13px;color:var(--muted);line-height:1.35}
 
-/* ---------- installment ---------- */
+/* ---------- новогодняя скидка ---------- */
+.sale-bar{display:block;background:var(--gold-grad);color:#1a0f0a;text-align:center;font-size:14px;font-weight:600;line-height:1.35;padding:10px 16px;text-decoration:none}
+.sale-bar b{font-weight:800;white-space:nowrap}
+.sale-pill{display:inline-flex;align-items:center;gap:8px;margin-bottom:20px;padding:8px 18px;border-radius:100px;border:1px solid rgba(240,217,181,.5);background:rgba(240,217,181,.1);color:var(--gold);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;text-decoration:none}
+.sale-pill b{color:#fff;font-size:15px;letter-spacing:0}
+/* ---------- installment (блок-плашка) ---------- */
 .instal{position:relative;overflow:hidden;border-radius:24px;padding:40px;background:linear-gradient(120deg,var(--wine) 0%,#3a1018 55%,#22100f 100%);border:1px solid rgba(240,217,181,.25);display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center}
 .instal::after{content:"";position:absolute;right:-80px;top:-80px;width:260px;height:260px;border-radius:50%;border:1px solid rgba(240,217,181,.18)}
 .instal .ico{width:68px;height:68px;border-radius:50%;display:grid;place-items:center;background:rgba(240,217,181,.1);border:1px solid rgba(240,217,181,.3)}
@@ -374,6 +379,9 @@ h3{font-size:26px}
 <body>
 <noscript><div><img src="https://mc.yandex.ru/watch/114153434" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 
+<!-- новогодняя скидка: сама скрывается после 31.12.2026 -->
+<a class="sale-bar sale" data-tg="sale" target="_blank" rel="noopener">🎄 Новогодняя распродажа: <b>−20% на все курсы</b> до 31 декабря</a>
+
 <!-- ================= HEADER ================= -->
 <header class="top">
   <div class="wrap">
@@ -406,6 +414,7 @@ h3{font-size:26px}
     <div class="wrap">
       <div class="hero-grid">
         <div>
+          <a class="sale-pill sale" data-tg="sale" target="_blank" rel="noopener"><b>−20%</b> на все курсы · до 31 декабря</a>
           <h1>Full Set<br>Master</h1>
           <p class="lead">Профессия nail-мастера с нуля за 3 недели</p>
           <p class="txt">Обучение в маленькой группе у практика с опытом больше 10 лет и судьи чемпионатов. Вся практика — под присмотром наставника. В конце — два международных сертификата Euro Fashion.</p>
@@ -434,15 +443,15 @@ h3{font-size:26px}
     </div>
   </section>
 
-  <!-- рассрочка -->
+  <!-- новогодняя скидка -->
   <div class="wrap">
-    <div class="instal">
-      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></svg></div>
+    <div class="instal sale">
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M19 5 5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></svg></div>
       <div>
-        <h3>Есть рассрочка</h3>
-        <p>Обучение можно оплатить частями. Удобный вариант подберу индивидуально — обсудим на пробном уроке.</p>
+        <h3>−20% на все курсы</h3>
+        <p>Новогодняя распродажа. Скидка действует только до 31 декабря.</p>
       </div>
-      <a class="btn btn-gold btn-sm" data-tg="instal" target="_blank" rel="noopener">Узнать про рассрочку</a>
+      <a class="btn btn-gold btn-sm" data-tg="sale" target="_blank" rel="noopener">Записаться со скидкой</a>
     </div>
   </div>
 
@@ -505,7 +514,7 @@ h3{font-size:26px}
           <a class="btn btn-line" data-tg="trial" data-course="Full Set Master Student" target="_blank" rel="noopener">Записаться на пробный урок</a>
         </div>
       </div>
-      <p class="pay-note">Оплата любым способом — в первый день курса после подписания договора. <b>Есть рассрочка.</b> Без скрытых расходов.</p>
+      <p class="pay-note">Оплата любым способом — в первый день курса после подписания договора. Без скрытых расходов.</p>
     </div>
   </section>
 
@@ -678,7 +687,7 @@ h3{font-size:26px}
         <details><summary>Можно прийти совсем без опыта?</summary><p>Да. Full Set Master и короткие курсы для новичков рассчитаны на старт с нуля — научу всему с первого урока.</p></details>
         <details><summary>Сколько длится обучение?</summary><p>Full Set Master — 3 недели: 9 основных и 9 дополнительных уроков для отработки техник. Короткие курсы — от 3 до 5 дней.</p></details>
         <details><summary>Чем Premium отличается от Student?</summary><p>Программа, преподаватель и сертификаты одинаковые. В Premium все материалы и формы уже включены. В Student стол, аппарат и лампа — от студии, а расходники и инструмент ученица покупает сама.</p></details>
-        <details><summary>Как оплатить и есть ли рассрочка?</summary><p>Оплата любым способом — в первый день курса после подписания договора. Есть рассрочка: удобный вариант обсудим лично на пробном уроке.</p></details>
+        <details><summary>Как оплатить?</summary><p>Оплата любым способом — в первый день курса после подписания договора.</p></details>
         <details><summary>Какой сертификат я получу?</summary><p>Международный сертификат академии Euro Fashion. На Full Set Master — два сертификата. Они позволяют работать в любой стране без пересдачи экзаменов.</p></details>
         <details><summary>Пробный урок действительно бесплатный?</summary><p>Да. Вы ничего не платите и ни к чему не обязаны — просто приходите, смотрите и задаёте вопросы.</p></details>
       </div>
@@ -696,6 +705,7 @@ h3{font-size:26px}
     <div class="wrap">
       <div class="hero-grid">
         <div>
+          <a class="sale-pill sale" data-tg="sale" target="_blank" rel="noopener"><b>−20%</b> на все курсы · до 31 декабря</a>
           <h1>Повышение<br>квалификации</h1>
           <p class="lead">Сложные техники, скорость и дизайн уровня чемпионатов</p>
           <p class="txt">Интенсивы по 3 дня у судьи чемпионатов с опытом больше 10 лет. Инструменты и материалы предоставляются — вы приходите и работаете.</p>
@@ -706,7 +716,7 @@ h3{font-size:26px}
             </a>
             <a class="btn btn-line" href="#m-courses">Смотреть курсы</a>
           </div>
-          <p class="hero-note"><b>Есть рассрочка</b> · портфолио и международный сертификат на каждом курсе</p>
+          <p class="hero-note">Портфолио и международный сертификат на каждом курсе</p>
         </div>
         <div class="photo">
           <div class="frame"><img src="img/works/IMG_9843.jpg" alt="Работа Дарьи Дружининой — наращивание с лепкой"></div>
@@ -764,7 +774,7 @@ h3{font-size:26px}
           <a class="btn btn-gold btn-sm" data-tg="master" data-course="Нижние формы" target="_blank" rel="noopener">Узнать даты</a>
         </div>
       </div>
-      <p class="pay-note">Портфолио и международный сертификат — на каждом курсе. <b>Есть рассрочка.</b></p>
+      <p class="pay-note">Портфолио и международный сертификат — на каждом курсе.</p>
     </div>
   </section>
 
@@ -787,13 +797,13 @@ h3{font-size:26px}
   <div data-include="reviews"></div>
 
   <div class="wrap">
-    <div class="instal">
-      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></svg></div>
+    <div class="instal sale">
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M19 5 5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></svg></div>
       <div>
-        <h3>Есть рассрочка</h3>
-        <p>Любой курс можно оплатить частями. Удобный вариант подберу индивидуально.</p>
+        <h3>−20% на все курсы</h3>
+        <p>Новогодняя распродажа. Скидка действует только до 31 декабря.</p>
       </div>
-      <a class="btn btn-gold btn-sm" data-tg="instal" target="_blank" rel="noopener">Узнать про рассрочку</a>
+      <a class="btn btn-gold btn-sm" data-tg="sale" target="_blank" rel="noopener">Записаться со скидкой</a>
     </div>
   </div>
 
@@ -994,7 +1004,7 @@ h3{font-size:26px}
     trial:   function(el){ var c = el && el.dataset.course;
                return c ? 'Хочу записаться на бесплатный пробный урок по курсу ' + c + '. Подскажите, пожалуйста, когда можно прийти?'
                         : 'Хочу записаться на бесплатный пробный урок. Подскажите, пожалуйста, когда можно прийти?'; },
-    instal:  function(){ return 'Хочу узнать про рассрочку на обучение.'; },
+    sale:    function(){ return 'Хочу записаться на курс со скидкой 20%. Подскажите, пожалуйста, подробности.'; },
     master:  function(el){ var c = el && el.dataset.course;
                return c ? 'Я мастер, интересует курс ' + c + '. Когда ближайший поток?'
                         : 'Я мастер, интересует повышение квалификации. Когда ближайшие потоки?'; },
@@ -1002,6 +1012,9 @@ h3{font-size:26px}
                return s ? 'Хочу записаться на ' + s + '. Когда есть свободные окошки?'
                         : 'Хочу записаться на маникюр. Когда есть свободные окошки?'; }
   };
+
+  /* ---------- скидка до 31.12.2026: после — убрать плашки ---------- */
+  if (Date.now() >= Date.parse('2027-01-01T00:00:00+05:00')) document.querySelectorAll('.sale').forEach(function(el){ el.remove(); });
 
   /* ---------- отзывы во все вкладки ---------- */
   var tpl = document.getElementById('tpl-reviews');
@@ -1019,8 +1032,8 @@ h3{font-size:26px}
   document.addEventListener('keydown', function(e){ if (e.key === 'Escape') lb.classList.remove('on'); });
 
   /* ---------- статистика: Meta Pixel + Яндекс Метрика ---------- */
-  var YM_ID = 114153434; /* Яндекс Метрика. Цели (JavaScript-событие): tg_click, trial, instal, master, nails, general */
-  var LABEL = { trial:'Пробный урок', instal:'Рассрочка', master:'Повышение квалификации', nails:'Маникюр: свободные окошки', general:'Вопрос в Telegram' };
+  var YM_ID = 114153434; /* Яндекс Метрика. Цели (JavaScript-событие): tg_click, trial, sale, master, nails, general */
+  var LABEL = { trial:'Пробный урок', sale:'Скидка 20%', master:'Повышение квалификации', nails:'Маникюр: свободные окошки', general:'Вопрос в Telegram' };
   function track(goal, detail){
     var name = (LABEL[goal] || goal) + (detail ? ' — ' + detail : '');
     try { if (window.fbq) fbq('track', 'Contact', { content_name: name, content_category: LABEL[goal] || goal }); } catch(e){}
