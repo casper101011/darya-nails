@@ -136,10 +136,18 @@ h3{font-size:26px}
 .stat span{display:block;margin-top:8px;font-size:13px;color:var(--muted);line-height:1.35}
 
 /* ---------- новогодняя скидка ---------- */
-.sale-bar{display:block;background:var(--gold-grad);color:#1a0f0a;text-align:center;font-size:14px;font-weight:600;line-height:1.35;padding:10px 16px;text-decoration:none}
+.sale-bar{display:flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(90deg,#8e0c1e 0%,#d1203a 50%,#8e0c1e 100%);color:#fff;text-align:center;font-size:14px;font-weight:600;line-height:1.35;padding:10px 16px;text-decoration:none;letter-spacing:.01em}
+.sale-bar svg{width:17px;height:17px;flex:none;opacity:.95}
 .sale-bar b{font-weight:800;white-space:nowrap}
-.sale-pill{display:inline-flex;align-items:center;gap:8px;margin-bottom:20px;padding:8px 18px;border-radius:100px;border:1px solid rgba(240,217,181,.5);background:rgba(240,217,181,.1);color:var(--gold);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;text-decoration:none}
+.sale-pill{display:inline-flex;align-items:center;gap:8px;margin-bottom:20px;padding:8px 18px;border-radius:100px;border:1px solid #e8495f;background:linear-gradient(90deg,#b3142b,#d4213a);color:#fff;box-shadow:0 8px 24px rgba(209,32,58,.35);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;text-decoration:none}
 .sale-pill b{color:#fff;font-size:15px;letter-spacing:0}
+/* ---------- блок скидки (красный) ---------- */
+.instal.sale{background:linear-gradient(120deg,#6e0918 0%,#b3142b 55%,#d4213a 100%);border-color:rgba(255,255,255,.22)}
+.instal.sale::after{border-color:rgba(255,255,255,.18)}
+.instal.sale p{color:#ffe1e5}
+.instal.sale .ico{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.35)}
+.instal.sale .ico svg{color:#fff}
+.instal.sale .btn-gold{background:#fff;color:#8e0c1e;box-shadow:0 10px 26px rgba(0,0,0,.25)}
 /* ---------- installment (блок-плашка) ---------- */
 .instal{position:relative;overflow:hidden;border-radius:24px;padding:40px;background:linear-gradient(120deg,var(--wine) 0%,#3a1018 55%,#22100f 100%);border:1px solid rgba(240,217,181,.25);display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center}
 .instal::after{content:"";position:absolute;right:-80px;top:-80px;width:260px;height:260px;border-radius:50%;border:1px solid rgba(240,217,181,.18)}
@@ -380,7 +388,7 @@ h3{font-size:26px}
 <noscript><div><img src="https://mc.yandex.ru/watch/114153434" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 
 <!-- новогодняя скидка: сама скрывается после 31.12.2026 -->
-<a class="sale-bar sale" data-tg="sale" target="_blank" rel="noopener">🎄 Новогодняя распродажа: <b>−20% на все курсы</b> до 31 декабря</a>
+<a class="sale-bar sale" data-tg="sale" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M3.3 7l17.4 10M20.7 7 3.3 17M9.5 3.6 12 6l2.5-2.4M9.5 20.4 12 18l2.5 2.4M3.1 10.4l3.3-.9-.9-3.3M20.9 13.6l-3.3.9.9 3.3M18.5 6.2l-.9 3.3 3.3.9M5.5 17.8l.9-3.3-3.3-.9"/></svg><span>Новогодняя распродажа: <b>−20% на все курсы</b> до 31 декабря</span></a>
 
 <!-- ================= HEADER ================= -->
 <header class="top">
