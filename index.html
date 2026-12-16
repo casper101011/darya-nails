@@ -141,8 +141,11 @@ h3{font-size:26px}
 .sale-bar b{font-weight:800;white-space:nowrap}
 .sale-pill{display:inline-flex;align-items:center;gap:8px;margin-bottom:20px;padding:8px 18px;border-radius:100px;border:1px solid #e8495f;background:linear-gradient(90deg,#b3142b,#d4213a);color:#fff;box-shadow:0 8px 24px rgba(209,32,58,.35);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;text-decoration:none}
 .sale-pill b{color:#fff;font-size:15px;letter-spacing:0}
-.price .was{display:flex;align-items:center;gap:10px;font-family:var(--sans);font-size:15px;color:var(--muted);text-decoration:line-through;text-decoration-color:#e0334b;text-decoration-thickness:2px;margin-bottom:8px}
-.price .was i{display:inline-block;font-style:normal;text-decoration:none;font-size:12px;font-weight:700;color:#fff;background:linear-gradient(90deg,#b3142b,#d4213a);padding:3px 9px;border-radius:100px;letter-spacing:.02em}
+.price .was{display:flex;align-items:center;flex-wrap:wrap;gap:10px;font-family:var(--sans);font-size:16px;color:var(--muted);margin-bottom:10px}
+.price .was em{font-style:normal}
+.price .was s{position:relative;text-decoration:none;color:#cfc3b8;white-space:nowrap}
+.price .was s::after{content:"";position:absolute;left:-3px;right:-3px;top:50%;height:2px;background:#e0334b;border-radius:2px;transform:rotate(-14deg)}
+.price .was i{font-style:normal;font-size:13px;font-weight:700;color:#fff;background:linear-gradient(90deg,#b3142b,#d4213a);padding:4px 10px;border-radius:100px;letter-spacing:.02em}
 .price .now{display:block}
 .price .nosale{display:none}
 .sale-over .price .nosale{display:inline}
@@ -503,7 +506,7 @@ h3{font-size:26px}
           <span class="badge">Всё включено</span>
           <h3>Premium</h3>
           <p class="sub">Приходите — всё для работы уже на столе</p>
-          <div class="price"><span class="was sale">8 500 000 сум<i>−20%</i></span><span class="now sale">6 800 000<small>сум</small></span><span class="nosale">8 500 000<small>сум</small></span></div>
+          <div class="price"><span class="was sale"><em>Было</em><s>8 500 000 сум</s><i>−20%</i></span><span class="now sale">6 800 000<small>сум</small></span><span class="nosale">8 500 000<small>сум</small></span></div>
           <ul class="checks">
             <li>Полностью оборудованный профессиональный стол: аппарат, лампа и всё необходимое</li>
             <li>Большой запас верхних и нижних форм</li>
@@ -517,7 +520,7 @@ h3{font-size:26px}
           <span class="badge">Свои материалы</span>
           <h3>Student</h3>
           <p class="sub">Та же программа — расходники ваши</p>
-          <div class="price"><span class="was sale">6 000 000 сум<i>−20%</i></span><span class="now sale">4 800 000<small>сум</small></span><span class="nosale">6 000 000<small>сум</small></span></div>
+          <div class="price"><span class="was sale"><em>Было</em><s>6 000 000 сум</s><i>−20%</i></span><span class="now sale">4 800 000<small>сум</small></span><span class="nosale">6 000 000<small>сум</small></span></div>
           <ul class="checks">
             <li>Профессиональный стол, аппарат и лампа на время курса</li>
             <li>Вся программа Full Set Master</li>
@@ -617,7 +620,7 @@ h3{font-size:26px}
             <li>Классический и аппаратный маникюр</li>
             <li>Покрытие гель-лаком</li>
           </ul>
-          <div class="price"><span class="was sale">3 000 000 сум<i>−20%</i></span><span class="now sale">2 400 000<small>сум</small></span><span class="nosale">3 000 000<small>сум</small></span></div>
+          <div class="price"><span class="was sale"><em>Было</em><s>3 000 000 сум</s><i>−20%</i></span><span class="now sale">2 400 000<small>сум</small></span><span class="nosale">3 000 000<small>сум</small></span></div>
           <a class="btn btn-line btn-sm" data-tg="trial" data-course="Маникюр для начинающих" target="_blank" rel="noopener">Записаться на пробный урок</a>
         </div>
         <div class="card course">
@@ -630,7 +633,7 @@ h3{font-size:26px}
             <li>Арт-отпечатка</li>
             <li>Скорость работы</li>
           </ul>
-          <div class="price"><span class="was sale">3 000 000 сум<i>−20%</i></span><span class="now sale">2 400 000<small>сум</small></span><span class="nosale">3 000 000<small>сум</small></span></div>
+          <div class="price"><span class="was sale"><em>Было</em><s>3 000 000 сум</s><i>−20%</i></span><span class="now sale">2 400 000<small>сум</small></span><span class="nosale">3 000 000<small>сум</small></span></div>
           <a class="btn btn-line btn-sm" data-tg="trial" data-course="Верхние формы" target="_blank" rel="noopener">Записаться на пробный урок</a>
         </div>
         <div class="card course">
@@ -643,7 +646,7 @@ h3{font-size:26px}
             <li>Практика</li>
             <li>Все инструменты и расходники предоставляются</li>
           </ul>
-          <div class="price"><span class="was sale">4 000 000 сум<i>−20%</i></span><span class="now sale">3 200 000<small>сум</small></span><span class="nosale">4 000 000<small>сум</small></span></div>
+          <div class="price"><span class="was sale"><em>Было</em><s>4 000 000 сум</s><i>−20%</i></span><span class="now sale">3 200 000<small>сум</small></span><span class="nosale">4 000 000<small>сум</small></span></div>
           <a class="btn btn-line btn-sm" data-tg="trial" data-course="Нижние формы" target="_blank" rel="noopener">Записаться на пробный урок</a>
         </div>
       </div>
@@ -757,7 +760,7 @@ h3{font-size:26px}
             <li>«Инста-ногти» — работы, которые продают</li>
             <li>Все инструменты, расходники и цветники предоставляются</li>
           </ul>
-          <div class="price"><span class="was sale">2 600 000 сум<i>−20%</i></span><span class="now sale">2 080 000<small>сум</small></span><span class="nosale">2 600 000<small>сум</small></span></div>
+          <div class="price"><span class="was sale"><em>Было</em><s>2 600 000 сум</s><i>−20%</i></span><span class="now sale">2 080 000<small>сум</small></span><span class="nosale">2 600 000<small>сум</small></span></div>
           <a class="btn btn-gold btn-sm" data-tg="master" data-course="Nail Boost" target="_blank" rel="noopener">Узнать даты</a>
         </div>
         <div class="card course">
@@ -770,7 +773,7 @@ h3{font-size:26px}
             <li>Роспись</li>
             <li>Все инструменты и расходники предоставляются</li>
           </ul>
-          <div class="price"><span class="was sale">3 500 000 сум<i>−20%</i></span><span class="now sale">2 800 000<small>сум</small></span><span class="nosale">3 500 000<small>сум</small></span></div>
+          <div class="price"><span class="was sale"><em>Было</em><s>3 500 000 сум</s><i>−20%</i></span><span class="now sale">2 800 000<small>сум</small></span><span class="nosale">3 500 000<small>сум</small></span></div>
           <a class="btn btn-gold btn-sm" data-tg="master" data-course="Авангард" target="_blank" rel="noopener">Узнать даты</a>
         </div>
         <div class="card course">
@@ -783,7 +786,7 @@ h3{font-size:26px}
             <li>Практика</li>
             <li>Все инструменты и расходники предоставляются</li>
           </ul>
-          <div class="price"><span class="was sale">4 000 000 сум<i>−20%</i></span><span class="now sale">3 200 000<small>сум</small></span><span class="nosale">4 000 000<small>сум</small></span></div>
+          <div class="price"><span class="was sale"><em>Было</em><s>4 000 000 сум</s><i>−20%</i></span><span class="now sale">3 200 000<small>сум</small></span><span class="nosale">4 000 000<small>сум</small></span></div>
           <a class="btn btn-gold btn-sm" data-tg="master" data-course="Нижние формы" target="_blank" rel="noopener">Узнать даты</a>
         </div>
       </div>
@@ -1088,6 +1091,8 @@ h3{font-size:26px}
   var STICKY_GOAL = { obuchenie:'trial', master:'master', manikur:'nails' };
   function show(id, scroll){
     if (TABS.indexOf(id) < 0) id = 'obuchenie';
+    /* картинки вкладки грузим сразу: в скрытой вкладке «ленивые» картинки на части телефонов не подгружаются */
+    document.querySelectorAll('#p-' + id + ' img[loading="lazy"]').forEach(function(im){ im.loading = 'eager'; });
     TABS.forEach(function(t){
       document.getElementById('p-' + t).classList.toggle('on', t === id);
       document.getElementById('t-' + t).setAttribute('aria-selected', t === id ? 'true' : 'false');
