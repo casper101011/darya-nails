@@ -1009,21 +1009,24 @@ h3{font-size:26px}
 <script>
 (function(){
   var TG = 'DrujininaDarya';
-  var HELLO = 'Здравствуйте, Дарья! ';
+  var HELLO = 'Здравствуйте! ';
 
   function link(msg){
     return 'https://t.me/' + TG + '?text=' + encodeURIComponent(HELLO + msg);
   }
 
+  /* короткие конкретные вопросы: человеку легче нажать «Отправить», а Дарье сразу ясно, про какой курс */
+  var ASK = 'Расскажите, пожалуйста, про ';
   var MSG = {
-    general: function(){ return 'Пишу с вашего сайта, хочу задать вопрос.'; },
-    trial:   function(el){ var c = el && el.dataset.course;
-               return c ? 'Хочу записаться на бесплатный пробный урок по курсу ' + c + '. Подскажите, пожалуйста, когда можно прийти?'
-                        : 'Хочу записаться на бесплатный пробный урок. Подскажите, пожалуйста, когда можно прийти?'; },
-    sale:    function(){ return 'Хочу записаться на курс со скидкой 20%. Подскажите, пожалуйста, подробности.'; },
+    general: function(){ return 'Хочу задать вопрос.'; },
+    trial:   function(el){ var c = (el && el.dataset.course) || 'Full Set Master';
+               return ASK + 'курс ' + c + '.'; },
+    sale:    function(el){ return (el && el.closest && el.closest('#p-master'))
+               ? ASK + 'курсы повышения квалификации со скидкой 20%.'
+               : ASK + 'курс Full Set Master со скидкой 20%.'; },
     master:  function(el){ var c = el && el.dataset.course;
-               return c ? 'Я мастер, интересует курс ' + c + '. Когда ближайший поток?'
-                        : 'Я мастер, интересует повышение квалификации. Когда ближайшие потоки?'; },
+               return c ? ASK + 'курс ' + c + ' и ближайшие даты.'
+                        : ASK + 'курсы повышения квалификации и ближайшие даты.'; },
     nails:   function(el){ var s = el && el.dataset.service;
                return s ? 'Хочу записаться на ' + s + '. Когда есть свободные окошки?'
                         : 'Хочу записаться на маникюр. Когда есть свободные окошки?'; }
@@ -1066,8 +1069,7 @@ h3{font-size:26px}
   var day = '', bookBtn = document.getElementById('bookBtn'), courseSel = document.getElementById('course');
   function updateBook(){
     var c = courseSel.value;
-    var msg = 'Хочу записаться на бесплатный пробный урок' + (c ? ' по курсу ' + c : '') + '. ' +
-              (day ? 'Удобно ' + day + '. Подскажите, пожалуйста, время.' : 'Подскажите, пожалуйста, когда можно прийти?');
+    var msg = ASK + 'курс ' + (c || 'Full Set Master') + '.' + (day ? ' Удобно прийти на пробный урок ' + day + '.' : '');
     bookBtn.href = link(msg);
   }
   document.querySelectorAll('.day').forEach(function(b){
